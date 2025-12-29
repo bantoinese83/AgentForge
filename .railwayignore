@@ -1,0 +1,16 @@
+# Ignore files for Railway deployment
+frontend/
+docs/
+scripts/
+*.md
+.env*
+.git/
+node_modules/
+.next/
+logs/
+uploads/
+*.log
+docker-compose*.yml
+vercel.json
+Procfile
+

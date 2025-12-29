@@ -1,0 +1,18 @@
+# Ignore files for Vercel deployment
+backend/
+docs/
+scripts/
+*.md
+.env*
+.git/
+node_modules/
+.next/
+logs/
+uploads/
+*.log
+docker-compose*.yml
+Dockerfile
+railway.json
+railway.toml
+Procfile
+

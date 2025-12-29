@@ -1,0 +1,33 @@
+{
+  "name": "agentforge",
+  "version": "1.0.0",
+  "description": "Transform customer support chat logs into production-ready AI agents",
+  "private": true,
+  "scripts": {
+    "setup": "make setup",
+    "dev": "make dev",
+    "dev:backend": "make dev-backend",
+    "dev:frontend": "make dev-frontend",
+    "build": "make build",
+    "test": "make test",
+    "lint": "make lint",
+    "format": "make format",
+    "type-check": "make type-check",
+    "quality-check": "make quality-check",
+    "clean": "make clean",
+    "docker:up": "make docker-up",
+    "docker:down": "make docker-down",
+    "docker:logs": "make docker-logs"
+  },
+  "keywords": [
+    "ai",
+    "llm",
+    "agents",
+    "langgraph",
+    "fastapi",
+    "nextjs"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
